@@ -1,0 +1,69 @@
+
+body {
+  background-color: f4f4f4;
+  text-align: center;
+  font-family: Georgia, serif;
+  -webkit-text-stroke: 1px black;
+
+}
+.color-box {
+  width: 300px;
+  height: 150px;
+  border-radius: 20px;
+  border: 2px solid black;
+}
+.color-grid {
+  display: flex;
+  gap: 100px;
+}
+.color1 {
+  background-color: #ff0000;
+}
+.color2 {
+  background-color: rgb(50, 200, 50);
+}
+.color3 {
+  background-color: blue;
+}
+.color4 {
+  background-color: hsl(150, 45%, 20%);
+}
+.color5 {
+  background-color: #f223;
+}
+.violet {
+  color: violet;
+}
+.indigo {
+  color: indigo;
+}
+.navy {
+  color: navy;
+}
+.green {
+  color: rgb(100, 100, 0);
+}
+.yellow {
+  color: rgb(150, 100, 100);
+}
+.blue {
+  color: hsl(196, 45%, 70%);
+}
+.pink {
+  color: hsl(23, 25%, 67%);
+}
+.brown {
+  color: brown;
+}
+.black {
+  color: rgba(125, 129, 115, 1);
+}
+.nice {
+  color: rgb(255, 0, 150);
+}
+.good {
+  color: #a2359b;
+}
+.sixseven {
+  color: #b67c23;
+}
